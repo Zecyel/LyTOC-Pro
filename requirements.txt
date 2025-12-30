@@ -1,3 +1,4 @@
 datasets
 anthropic
 python-dotenv
+huggingface-hub
