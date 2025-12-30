@@ -1,0 +1,326 @@
+[
+  {
+    "homework": "hw1",
+    "exercise_number": "1",
+    "content": "Prove\n\n$$\\frac{1}{2\\ln 2} + \\frac{1}{3\\ln 3} + \\ldots + \\frac{1}{n\\ln n} = \\ln\\ln n + O(1)$$\n\nand\n\n$$\\frac{1}{1^{1.1}} + \\frac{1}{2^{1.1}} + \\ldots \\frac{1}{n^{1.1}} = O(1).$$",
+    "full_id": "hw1_ex1"
+  },
+  {
+    "homework": "hw1",
+    "exercise_number": "2",
+    "content": "Order the following functions by asymptotic growth. Place $f$ before $g$ if $f(n) = O(g(n))$.\n\n* $n^n$\n* $\\sqrt{n}$\n* $\\log\\log n$\n* $0.001n^7$\n* $5000n$\n* $e^n$\n* $2^{\\log^2 n}$\n* $10^{10^{10}}$\n* $n!$\n* $2^{2^n}$",
+    "full_id": "hw1_ex2"
+  },
+  {
+    "homework": "hw1",
+    "exercise_number": "3",
+    "content": "Let $\\Sigma = \\{0, 1\\}$. Let language\n\n$$L = \\{w \\in \\{0, 1\\}^* : w \\text{ has an unequal number of 0's and 1's}\\}.$$\n\nProve $L^* = \\Sigma^*$.",
+    "full_id": "hw1_ex3"
+  },
+  {
+    "homework": "hw10",
+    "exercise_number": "1",
+    "content": "Use first-order Peano arithmetic formulas to express \"$m = 2^n$\".",
+    "full_id": "hw10_ex1"
+  },
+  {
+    "homework": "hw10",
+    "exercise_number": "2",
+    "content": "Prove P is closed under Kleene star. In other words, if a language $L$ belongs to P, then so does $L^*$.",
+    "full_id": "hw10_ex2"
+  },
+  {
+    "homework": "hw10",
+    "exercise_number": "3",
+    "content": "Let\n\n$$L_1 = \\{(\\alpha, x) : \\text{TM } M_\\alpha \\text{ accepts input } x\\},$$\n\nand\n\n$$L_2 = \\{\\alpha : \\text{TM } M_\\alpha \\text{ halts on the empty input}\\}.$$\n\nProve that $L_1 \\leq_T L_2$.",
+    "full_id": "hw10_ex3"
+  },
+  {
+    "homework": "hw11",
+    "exercise_number": "1",
+    "content": "Define the problem QUADEQ as follows: given m quadratic equations in n variables over the finite field GF(2),\n\n$$p_1(x_1, x_2, \\ldots, x_n) = 0,$$\n$$p_2(x_1, x_2, \\ldots, x_n) = 0,$$\n$$\\vdots$$\n$$p_m(x_1, x_2, \\ldots, x_n) = 0,$$\n\ndetermine whether there exists at least one solution. Prove that QUADEQ ∈ NP.",
+    "full_id": "hw11_ex1"
+  },
+  {
+    "homework": "hw11",
+    "exercise_number": "2",
+    "content": "Prove if L is NP-hard and L ∈ P, then P = NP.",
+    "full_id": "hw11_ex2"
+  },
+  {
+    "homework": "hw11",
+    "exercise_number": "3",
+    "content": "Prove that $L_1 \\leq_P L_2$ and $L_2 \\in$ NP, then $L_1 \\in$ NP.",
+    "full_id": "hw11_ex3"
+  },
+  {
+    "homework": "hw13",
+    "exercise_number": "1",
+    "content": "Construct a function $T(n)$ that satisfies $n \\leq T(n) \\leq n^2$ and is not time-constructible.",
+    "full_id": "hw13_ex1"
+  },
+  {
+    "homework": "hw13",
+    "exercise_number": "2",
+    "content": "Define the *low-degree clique* (LDC) problem as follows: Given a graph $G = (V, E)$ and an integer $k$, determine whether $G$ contains a clique of size at least $k$ consisting solely of vertices whose degree does not exceed the median vertex degree of $G$. Prove that LDC is NP-complete.",
+    "full_id": "hw13_ex2"
+  },
+  {
+    "homework": "hw13",
+    "exercise_number": "3",
+    "content": "Let\n\n$$\\text{DOUBLE-SAT} = \\{\\langle \\varphi \\rangle \\mid \\text{formula } \\varphi \\text{ has at least two satisfying assignments}\\}.$$\n\nProve that DOUBLE-SAT is NP-complete.",
+    "full_id": "hw13_ex3"
+  },
+  {
+    "homework": "hw2",
+    "exercise_number": "1",
+    "content": "Design a finite automaton that accepts the following language\n\n$$L = \\left\\{ w \\in \\{0, 1\\}^* \\mid w = w_1w_2 \\cdots w_n \\text{ such that } \\sum_{i=1}^{n} w_i 2^{n-i} \\equiv 0 \\pmod{5} \\right\\}.$$\n\nIn other words, the language $L$ is the set of all binary strings that represent multiples of 5, written with the most significant bit first (MSB). Draw the state diagram of the finite automaton.",
+    "full_id": "hw2_ex1"
+  },
+  {
+    "homework": "hw2",
+    "exercise_number": "2",
+    "content": "Design a finite automaton that recognizes the following language\n\n$$L = \\{w \\in \\{0, 1\\}^* : w \\text{ does not contain substring } 10\\}.$$\n\nDraw its state diagram.",
+    "full_id": "hw2_ex2"
+  },
+  {
+    "homework": "hw2",
+    "exercise_number": "3",
+    "content": "Use the definition of big-O notation to prove the following:\n\n1) If $f_1 = O(g_1)$ and $f_2 = O(g_2)$, then $f_1f_2 = O(g_1g_2)$.\n\n2) If $f_1 = O(g)$ and $f_2 = O(g)$, then $f_1 + f_2 = O(g)$.",
+    "full_id": "hw2_ex3"
+  },
+  {
+    "homework": "hw3",
+    "exercise_number": "1",
+    "content": "Define a *backward-read DFA* as a deterministic finite automaton that processes its input string from right to left. Prove that a language is regular if and only if it can be accepted by some backward-read DFA.",
+    "full_id": "hw3_ex1"
+  },
+  {
+    "homework": "hw3",
+    "exercise_number": "2",
+    "content": "Give a regular expression for language\n\n$$L = \\{w \\in \\{0, 1\\}^* : \\text{ the number of 1's in } w \\text{ is even, and the number of 0's is even}\\}.$$",
+    "full_id": "hw3_ex2"
+  },
+  {
+    "homework": "hw3",
+    "exercise_number": "3",
+    "content": "Construct NFAs corresponding to the following regular expressions:\n\n* $0^+ \\cup (01)^*$;\n* $(0 \\cup 1^+)0^*1^+$.",
+    "full_id": "hw3_ex3"
+  },
+  {
+    "homework": "hw5",
+    "exercise_number": "1",
+    "content": "The input is two binary numbers, $x$ and $y$ (with the most significant bit on the left), separated by a symbol #, for example, 100#100⊔. (Assume there are no leading zeros unless the number is zero.) Accept if $x$ and $y$ are equal.\n\nDraw the state diagram of the corresponding Turing machine and submit its source code on eLearning.",
+    "full_id": "hw5_ex1"
+  },
+  {
+    "homework": "hw5",
+    "exercise_number": "2",
+    "content": "Let language\n\n$$L = \\{0^n : n \\text{ is a Fibonacci number}\\}.$$\n\nDesign a Turing machine that decides L. Draw the state diagram of the corresponding Turing machine and submit its source code on eLearning.",
+    "full_id": "hw5_ex2"
+  },
+  {
+    "homework": "hw5",
+    "exercise_number": "3",
+    "content": "In the definition of the Turing machine, the head can move left or right. A Turing machine whose head can move left, right, or stay in place is called a *Turing machine with a stationary move*, or more formally:\n\n$$\\delta : Q \\times \\Gamma \\to Q \\times \\Gamma \\times \\{L, R, S\\}.$$\n\nProve that if a language $L$ can be decided by a Turing machine with stationary moves, then $L$ can also be decided by a standard Turing machine.",
+    "full_id": "hw5_ex3"
+  },
+  {
+    "homework": "hw6",
+    "exercise_number": "1",
+    "content": "Define a *two-dimensional* Turing machine to be a TM where each of its tapes is an infinite grid (and the machine can move not only Left and Right but also Up and Down).\n\nShow that if language L can be decided in time T(n) by a two-dimensional TM then L ∈ DTIME(T(n)<sup>2</sup>).",
+    "full_id": "hw6_ex1"
+  },
+  {
+    "homework": "hw6",
+    "exercise_number": "2",
+    "content": "Define a *one-tape two-head Turing machine* as a Turing machine equipped with a single tape but two independent heads operating on it. Each head can read, write, and move simultaneously and independently of the other. Both heads may read the same tape cell at the same time. Conflicts are resolved as follows:\n\n* If both heads attempt to write to the same cell simultaneously, the first head goes first, and the second head overwrites any previous content.\n\n* If the first head tries to write while the second head tries to read the same cell, the first head goes first, and the second head reads the updated content.\n\n* If the first head tries to read while the second head tries to write the same cell, the first head goes first, reading the old content, and then the second head updates the content.\n\nShow that if language L can be decided in time T(n) by a one-tape two-head Turing machine, then L ∈ DTIME(T(n)<sup>2</sup>).",
+    "full_id": "hw6_ex2"
+  },
+  {
+    "homework": "hw6",
+    "exercise_number": "3",
+    "content": "Prove the number of multitape Turing machines is countable.",
+    "full_id": "hw6_ex3"
+  },
+  {
+    "homework": "hw9",
+    "exercise_number": "1",
+    "content": "Prove that the Post Correspondence Problem is decidable over the unary alphabet Σ = {1}.",
+    "full_id": "hw9_ex1"
+  },
+  {
+    "homework": "hw9",
+    "exercise_number": "2",
+    "content": "Prove that the Post Correspondence Problem is undecidable over the binary alphabet Σ = {0, 1}, assuming that the PCP is undecidable over an arbitrary finite alphabet.",
+    "full_id": "hw9_ex2"
+  },
+  {
+    "homework": "hw9",
+    "exercise_number": "3",
+    "content": "Express the *Twin Prime Conjecture* in first-order Peano Arithmetic using only the symbols 0, S, +, ×, = and quantifiers ∀, ∃.\n\n(a) Define a formula Prime(x) expressing that x is a prime number.\n\n(b) Define a formula TwinPrime(p) expressing that p is the smaller number of a twin prime pair.\n\n(c) Write a single first-order PA formula that states: *for every number x, there exists a larger twin prime p > x*.",
+    "full_id": "hw9_ex3"
+  },
+  {
+    "exercise_number": "1a",
+    "content": "Exercise 1a:\nProve\n\n$$\\sum_{k=2}^{n} \\frac{1}{k(\\ln k)^2} = O(1)$$\n\nand\n\n$$\\sum_{k=1}^{n} \\frac{\\ln k}{k^2} = O(1).$$",
+    "homework": "hw1_synthetic",
+    "full_id": "hw1_synthetic_ex1a"
+  },
+  {
+    "exercise_number": "2a",
+    "content": "Exercise 2a:\nOrder the following functions by asymptotic growth. Place $f$ before $g$ if $f(n) = O(g(n))$.\n\n* $(\\log n)!$\n* $n^{\\log n}$\n* $2^{\\sqrt{n}}$\n* $n^3 \\log n$\n* $(\\log n)^{\\log n}$\n* $n^{1/\\log n}$\n* $2^{n/2}$\n* $(\\sqrt{2})^n$\n* $n^{\\sqrt{n}}$\n* $\\log(n!)$",
+    "homework": "hw1_synthetic",
+    "full_id": "hw1_synthetic_ex2a"
+  },
+  {
+    "exercise_number": "3a",
+    "content": "Exercise 3a:\nLet $\\Sigma = \\{a, b, c\\}$. Let language\n\n$$L = \\{w \\in \\Sigma^* : \\text{the number of } a\\text{'s in } w \\text{ is not divisible by 3}\\}.$$\n\nProve that $L^* = \\Sigma^*$.",
+    "homework": "hw1_synthetic",
+    "full_id": "hw1_synthetic_ex3a"
+  },
+  {
+    "exercise_number": "1a",
+    "content": "Use first-order Peano arithmetic formulas to express \"$n$ divides $m$\" (denoted $n \\mid m$).",
+    "homework": "hw10_synthetic",
+    "full_id": "hw10_synthetic_ex1a"
+  },
+  {
+    "exercise_number": "2a",
+    "content": "Prove that NP is closed under concatenation. In other words, if languages $L_1$ and $L_2$ both belong to NP, then so does $L_1 \\cdot L_2 = \\{xy : x \\in L_1 \\text{ and } y \\in L_2\\}$.",
+    "homework": "hw10_synthetic",
+    "full_id": "hw10_synthetic_ex2a"
+  },
+  {
+    "exercise_number": "3a",
+    "content": "Let\n\n$$L_3 = \\{(\\alpha, x, 1^t) : \\text{TM } M_\\alpha \\text{ accepts input } x \\text{ within } t \\text{ steps}\\},$$\n\nand\n\n$$L_4 = \\{(\\alpha, x) : \\text{TM } M_\\alpha \\text{ accepts input } x\\}.$$\n\nProve that $L_4 \\leq_T L_3$.",
+    "homework": "hw10_synthetic",
+    "full_id": "hw10_synthetic_ex3a"
+  },
+  {
+    "exercise_number": "4",
+    "content": "Exercise 4:\nDefine the problem CUBIC-EQ as follows: given m cubic equations in n variables over the integers,\n\n$$q_1(x_1, x_2, \\ldots, x_n) = 0,$$\n$$q_2(x_1, x_2, \\ldots, x_n) = 0,$$\n$$\\vdots$$\n$$q_m(x_1, x_2, \\ldots, x_n) = 0,$$\n\nwhere each $q_i$ has degree at most 3 and all coefficients are bounded by a polynomial in the input size, determine whether there exists a solution where each $x_i \\in \\{0, 1\\}$. Prove that CUBIC-EQ $\\in$ NP.",
+    "homework": "hw11_synthetic",
+    "full_id": "hw11_synthetic_ex4"
+  },
+  {
+    "exercise_number": "5",
+    "content": "Exercise 5:\nLet $L_1$ and $L_2$ be languages such that $L_1 \\leq_P L_2$ and $L_2 \\leq_P L_1$. Prove that if $L_1$ is NP-complete, then $L_2$ is NP-complete if and only if $L_2 \\in$ NP.",
+    "homework": "hw11_synthetic",
+    "full_id": "hw11_synthetic_ex5"
+  },
+  {
+    "exercise_number": "6",
+    "content": "Exercise 6:\nProve that if there exists a language $L$ such that $L \\in$ NP, $L \\notin$ P, and $L$ is not NP-complete, then P $\\neq$ NP. (Hint: Consider what would happen if P = NP and use the definitions of the complexity classes.)",
+    "homework": "hw11_synthetic",
+    "full_id": "hw11_synthetic_ex6"
+  },
+  {
+    "exercise_number": "1a",
+    "content": "Exercise 1a:\nConstruct a function $S(n)$ that satisfies $n \\log n \\leq S(n) \\leq n^3$ and is not space-constructible. Recall that a function $S: \\mathbb{N} \\to \\mathbb{N}$ is space-constructible if there exists a Turing machine that, on input $1^n$, uses exactly $S(n)$ space and halts.",
+    "homework": "hw13_synthetic",
+    "full_id": "hw13_synthetic_ex1a"
+  },
+  {
+    "exercise_number": "2a",
+    "content": "Exercise 2a:\nDefine the *balanced independent set* (BIS) problem as follows: Given a graph $G = (V, E)$ with vertex coloring $c: V \\to \\{\\text{red}, \\text{blue}\\}$ and an integer $k$, determine whether $G$ contains an independent set of size at least $2k$ that includes exactly $k$ red vertices and exactly $k$ blue vertices. Prove that BIS is NP-complete.",
+    "homework": "hw13_synthetic",
+    "full_id": "hw13_synthetic_ex2a"
+  },
+  {
+    "exercise_number": "3a",
+    "content": "Exercise 3a:\nLet\n\n$$\\text{ODD-SAT} = \\{\\langle \\varphi \\rangle \\mid \\text{formula } \\varphi \\text{ has an odd number of satisfying assignments}\\}.$$\n\nProve that ODD-SAT is NP-complete. (Hint: Consider the parity of satisfying assignments and how to force specific assignment counts.)",
+    "homework": "hw13_synthetic",
+    "full_id": "hw13_synthetic_ex3a"
+  },
+  {
+    "exercise_number": "4",
+    "content": "Exercise 4:\nDesign a finite automaton that accepts the following language\n\n$$L = \\left\\{ w \\in \\{0, 1\\}^* \\mid w = w_1w_2 \\cdots w_n \\text{ such that } \\sum_{i=1}^{n} w_i 2^{n-i} \\equiv 0 \\pmod{3} \\right\\}.$$\n\nIn other words, the language $L$ is the set of all binary strings that represent multiples of 3, written with the most significant bit first (MSB). Draw the state diagram of the finite automaton.",
+    "homework": "hw2_synthetic",
+    "full_id": "hw2_synthetic_ex4"
+  },
+  {
+    "exercise_number": "5",
+    "content": "Exercise 5:\nDesign a finite automaton that recognizes the following language\n\n$$L = \\{w \\in \\{a, b\\}^* : w \\text{ contains an even number of } a\\text{'s and an odd number of } b\\text{'s}\\}.$$\n\nDraw its state diagram. Hint: Consider tracking the parity of both symbols simultaneously.",
+    "homework": "hw2_synthetic",
+    "full_id": "hw2_synthetic_ex5"
+  },
+  {
+    "exercise_number": "6",
+    "content": "Exercise 6:\nUse the definition of big-O notation to prove the following:\n\n1) If $f = O(g)$ and $c > 0$ is a constant, then $cf = O(g)$.\n\n2) If $f_1 = O(g)$ and $f_2 = O(h)$, then $f_1 + f_2 = O(\\max\\{g, h\\})$.\n\n3) If $f = O(g)$ and $g = O(h)$, then $f = O(h)$ (transitivity of big-O).",
+    "homework": "hw2_synthetic",
+    "full_id": "hw2_synthetic_ex6"
+  },
+  {
+    "exercise_number": "4",
+    "content": "Define a *two-way DFA* as a deterministic finite automaton that can move its read head both left and right on the input tape (but cannot move past either end of the input). The automaton accepts if it enters an accept state after reading the rightmost symbol and moving right off the tape. Prove that a language is regular if and only if it can be accepted by some two-way DFA.",
+    "homework": "hw3_synthetic",
+    "full_id": "hw3_synthetic_ex4"
+  },
+  {
+    "exercise_number": "5",
+    "content": "Give a regular expression for the language\n\n$$L = \\{w \\in \\{a, b, c\\}^* : \\text{ the number of } a\\text{'s in } w \\text{ is divisible by 3, and } w \\text{ contains no two consecutive } b\\text{'s}\\}.$$",
+    "homework": "hw3_synthetic",
+    "full_id": "hw3_synthetic_ex5"
+  },
+  {
+    "exercise_number": "6",
+    "content": "Construct DFAs corresponding to the following regular expressions:\n\n* $(00)^* \\cup (11)^*$;\n* $(0 \\cup 1)^*01(0 \\cup 1)^* \\cap (0 \\cup 1)^*10(0 \\cup 1)^*$.\n\nNote: For the second expression, you may first construct NFAs for each part and then use the product construction for intersection.",
+    "homework": "hw3_synthetic",
+    "full_id": "hw3_synthetic_ex6"
+  },
+  {
+    "exercise_number": "4",
+    "content": "Exercise 4:\nThe input is a string over the alphabet $\\{a, b, c\\}$ followed by a symbol # and then another string over the same alphabet, for example, $aabbc\\#aabbc\\sqcup$. Design a Turing machine that accepts if the second string is the reverse of the first string.\n\nDraw the state diagram of the corresponding Turing machine and submit its source code on eLearning.",
+    "homework": "hw5_synthetic",
+    "full_id": "hw5_synthetic_ex4"
+  },
+  {
+    "exercise_number": "5",
+    "content": "Exercise 5:\nLet language\n\n$$L = \\{1^n : n \\text{ is a prime number}\\}.$$\n\nDesign a Turing machine that decides $L$. Draw the state diagram of the corresponding Turing machine and submit its source code on eLearning.",
+    "homework": "hw5_synthetic",
+    "full_id": "hw5_synthetic_ex5"
+  },
+  {
+    "exercise_number": "6",
+    "content": "Exercise 6:\nA *two-way infinite tape Turing machine* is a Turing machine whose tape is infinite in both directions (left and right), rather than being infinite only to the right with a left end. The tape head can move arbitrarily far in either direction. Formally, the tape can be indexed by all integers $\\mathbb{Z}$ rather than just non-negative integers $\\mathbb{N}$.\n\nProve that if a language $L$ can be decided by a two-way infinite tape Turing machine, then $L$ can also be decided by a standard Turing machine with a one-way infinite tape.",
+    "homework": "hw5_synthetic",
+    "full_id": "hw5_synthetic_ex6"
+  },
+  {
+    "exercise_number": "4",
+    "content": "Define a *queue automaton* to be a Turing machine where the tape acts as a queue (FIFO structure): the machine can only write to the rear of the queue and read/remove from the front of the queue. More formally, the machine has two operations: ENQUEUE (write a symbol to the rear) and DEQUEUE (read and remove a symbol from the front). Show that if language $L$ can be decided in time $T(n)$ by a queue automaton, then $L \\in \\text{DTIME}(T(n))$. That is, queue automata can be simulated by standard Turing machines with only constant factor overhead.",
+    "homework": "hw6_synthetic",
+    "full_id": "hw6_synthetic_ex4"
+  },
+  {
+    "exercise_number": "5",
+    "content": "Define a *k-dimensional Turing machine* (for $k \\geq 1$) to be a TM where each tape is an infinite $k$-dimensional grid, and the machine can move in any of the $2k$ directions (positive or negative along each of the $k$ axes). Prove that for any fixed $k \\geq 1$, if language $L$ can be decided in time $T(n)$ by a $k$-dimensional Turing machine, then $L \\in \\text{DTIME}(T(n)^k)$. Your proof should work for arbitrary constant $k$ and clearly show where the exponent $k$ arises in the simulation.",
+    "homework": "hw6_synthetic",
+    "full_id": "hw6_synthetic_ex5"
+  },
+  {
+    "exercise_number": "6",
+    "content": "Define a *branching Turing machine* as a nondeterministic Turing machine where at each step, the machine can split into at most $b$ branches (for some fixed constant $b \\geq 2$), each following a different computational path. The machine accepts if any branch accepts within the time bound. Show that if language $L$ can be decided in time $T(n)$ by a branching Turing machine with branching factor $b$, then $L \\in \\text{NTIME}(T(n))$. Furthermore, prove that the class of languages decidable by branching Turing machines in polynomial time is exactly $\\text{NP}$, regardless of the branching factor $b$ (as long as $b$ is a constant $\\geq 2$).",
+    "homework": "hw6_synthetic",
+    "full_id": "hw6_synthetic_ex6"
+  },
+  {
+    "exercise_number": "4",
+    "content": "Exercise 4:\nProve that the Post Correspondence Problem is decidable when restricted to instances where all tiles have the property that the top string and bottom string differ in length by at most 1. That is, for each tile $(u_i, v_i)$, we have $||u_i| - |v_i|| \\leq 1$. You may assume the alphabet $\\Sigma$ has at least two symbols.",
+    "homework": "hw9_synthetic",
+    "full_id": "hw9_synthetic_ex4"
+  },
+  {
+    "exercise_number": "5",
+    "content": "Exercise 5:\nConsider the Modified Post Correspondence Problem (MPCP), where we must start with a specific designated first tile.\n\n(a) Prove that if PCP is undecidable over alphabet $\\Sigma = \\{0, 1\\}$, then MPCP is also undecidable over the same alphabet.\n\n(b) Show a reduction in the opposite direction: given an instance of MPCP over alphabet $\\Sigma$, construct an instance of PCP over an extended alphabet $\\Sigma' \\supseteq \\Sigma$ such that the MPCP instance has a solution if and only if the PCP instance has a solution.",
+    "homework": "hw9_synthetic",
+    "full_id": "hw9_synthetic_ex5"
+  },
+  {
+    "exercise_number": "6",
+    "content": "Exercise 6:\nExpress the *Goldbach Conjecture* in first-order Peano Arithmetic using only the symbols $0$, $S$, $+$, $\\times$, $=$ and quantifiers $\\forall$, $\\exists$.\n\n(a) Define a formula $\\text{Even}(x)$ expressing that $x$ is an even number greater than $2$.\n\n(b) Define a formula $\\text{SumOfTwoPrimes}(n)$ expressing that $n$ can be written as the sum of two prime numbers.\n\n(c) Write a single first-order PA formula that states: *every even integer greater than 2 is the sum of two primes*.",
+    "homework": "hw9_synthetic",
+    "full_id": "hw9_synthetic_ex6"
+  }
+]
