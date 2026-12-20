@@ -1,7 +1,9 @@
 ---
 language:
 - en
-license: mit
+license: other
+license_name: MITNC-1.0
+license_link: https://github.com/the-shop/mitnc/blob/main/LICENSE
 size_categories:
 - n<1K
 task_categories:
@@ -234,7 +236,7 @@ for hw, exercises in sorted(homeworks.items()):
 
 ### Licensing Information
 
-This dataset is licensed under the MIT License.
+This dataset is licensed under MITNC-1.0 (MIT + No Claude).
 
 ### Citation Information
 

@@ -2,7 +2,7 @@
 
 [![Dataset](https://img.shields.io/badge/🤗%20Dataset-LyTOC--Pro-blue)](https://huggingface.co/datasets/Zecyel/LyTOC-Pro)
 [![GitHub](https://img.shields.io/badge/GitHub-LyTOC--Pro-green)](https://github.com/Zecyel/LyTOC-Pro)
-[![License](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
+[![License: MITNC-1.0](https://img.shields.io/badge/License-MITNC--1.0-red.svg)](https://github.com/the-shop/mitnc/blob/main/LICENSE)
 
 An expanded Theory of Computation dataset that synthesizes additional exercises using AI, based on the original [LyTOC dataset](https://huggingface.co/datasets/Zecyel/LyTOC).
 
@@ -171,7 +171,7 @@ If you use this dataset in your research, please cite:
 
 ## License
 
-This project is licensed under the MIT License - see the LICENSE file for details.
+This project is licensed under MITNC-1.0 (MIT + No Claude) - see the LICENSE file for details.
 
 ## Acknowledgments
 
